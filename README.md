@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hola, soy Elfer Velasco
 
-<!--
-**elferstudio/elferstudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador independiente desde **Tarapoto, Perú**. Construyo aplicaciones Android minimalistas, utilidades educativas y proyectos experimentales.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Proyectos y enlaces
+
+* **Página oficial (descargas y portafolio):** [https://TU-USUARIO.github.io/](https://TU-USUARIO.github.io/)
+* **Instagram:** [@velascoelfer](https://www.instagram.com/velascoelfer/)
+* **Juegos (itch.io):** [https://TU-USUARIO.itch.io](https://TU-USUARIO.itch.io)
+
+---
+
+### Tecnologías que uso
+
+`Python` · `Kivy` · `SQLite` · `HTML / CSS / JS` · `Android (Buildozer)`
+
+---
+
+### En qué estoy trabajando
+
+* Aplicaciones Android educativas y offline-first.
+* Diseño de herramientas comunitarias y juegos indie gratuitos.
