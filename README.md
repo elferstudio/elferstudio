@@ -8,7 +8,7 @@ Desarrollador independiente desde **Tarapoto, Perú**. Construyo aplicaciones An
 
 * **Página oficial (descargas y portafolio):** [https://TU-USUARIO.github.io/](https://TU-USUARIO.github.io/)
 * **Instagram:** [@velascoelfer](https://www.instagram.com/velascoelfer/)
-* **Juegos (itch.io):** [https://TU-USUARIO.itch.io](https://TU-USUARIO.itch.io)
+* **Juegos (itch.io):** [https://TU-USUARIO.itch.io]()
 
 ---
 
